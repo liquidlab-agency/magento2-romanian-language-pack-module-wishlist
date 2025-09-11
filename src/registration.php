@@ -9,6 +9,6 @@ declare(strict_types=1);
 
 \Magento\Framework\Component\ComponentRegistrar::register(
     \Magento\Framework\Component\ComponentRegistrar::LANGUAGE,
-    'liquidlab_ro_ro_wishlist',
+    'liquidlab_wishlist_ro_ro',
     __DIR__
 );
